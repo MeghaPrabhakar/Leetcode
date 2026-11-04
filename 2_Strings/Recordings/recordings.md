@@ -113,9 +113,32 @@ Output: false
 
 ```python
 class Solution:
-    def isPalindrome(self, s):
-        cleaned = ''.join(ch.lower() for ch in s if ch.isalnum())
-        return cleaned == cleaned[::-1]
+    def isPalindrome(self, s: str) -> bool:
+        #METHOD2: two pointer approach
+        l,r=0,len(s)-1
+        while l<r:
+            if(not s[l].isalnum()):
+                l+=1
+            elif(not s[r].isalnum()):
+                r-=1
+            else: 
+                if s[l].lower()!=s[r].lower():
+                    return False
+                l+=1 
+                r-=1
+        return True
+
+        #METHOD1 : O(n) - do not use for interviews
+        # modified_string=[]
+        # s_modified=''
+        # s=s.lower()
+        # for i in s :
+        #     if i.isalnum():
+        #         s_modified+=i
+        #         #modified_string.append((s[i]))
+        # #print("".join(modified_string)
+        # return(s_modified == s_modified[::-1])
+
 ```
 
 </details>
