@@ -10,6 +10,8 @@ Topic 7: Reordering Lists
 ## Linked List Cheat Sheet
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MeghaPrabhakar/Leetcode/main/DSA%20%26%20LeetCode%20Roadmap%20Infographic.png" alt="Linked List Cheat Sheet - 7 Key Patterns">
+  <a href="https://github.com/MeghaPrabhakar/Leetcode/blob/main/8_Linked_Lists/Linked%20List%20Cheat%20Sheet_%207%20Key%20Patterns.png">
+    <img src="https://raw.githubusercontent.com/MeghaPrabhakar/Leetcode/main/8_Linked_Lists/Linked%20List%20Cheat%20Sheet_%207%20Key%20Patterns.png" alt="Linked List Cheat Sheet - 7 Key Patterns">
+  </a>
 </p>
 
